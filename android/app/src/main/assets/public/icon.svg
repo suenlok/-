@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background squircle (Xiaomi HyperOS / Android style) -->
+  <rect width="512" height="512" rx="128" fill="url(#bg)"/>
+  <rect width="504" height="504" x="4" y="4" rx="124" fill="none" stroke="#334155" stroke-width="6"/>
+
+  <!-- Left Prism Facet (Cyan - Pure Theory) -->
+  <path d="M 256,110 L 120,380 L 256,330 Z" fill="url(#cyanGrad)" opacity="0.9" filter="url(#glow)"/>
+  
+  <!-- Right Prism Facet (Amber - Actual Reality) -->
+  <path d="M 256,110 L 256,330 L 392,380 Z" fill="url(#amberGrad)" opacity="0.95" filter="url(#glow)"/>
+
+  <!-- Central Prism Refraction Ray -->
+  <line x1="256" y1="100" x2="256" y2="410" stroke="#f8fafc" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Spectral Refraction Dispersion Lines -->
+  <line x1="256" y1="240" x2="100" y2="290" stroke="#0ea5e9" stroke-width="4" stroke-dasharray="6 4" opacity="0.8"/>
+  <line x1="256" y1="240" x2="412" y2="290" stroke="#f59e0b" stroke-width="4" stroke-dasharray="6 4" opacity="0.8"/>
+
+  <!-- Central Core Aperture / Lens Ring -->
+  <circle cx="256" cy="240" r="32" fill="#020617" stroke="#f8fafc" stroke-width="5"/>
+  <circle cx="256" cy="240" r="14" fill="#f59e0b"/>
+
+  <!-- Typography Wordmark abbreviation -->
+  <text x="256" y="445" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="900" fill="#94a3b8" text-anchor="middle" letter-spacing="6">DUAL MATRIX</text>
+</svg>

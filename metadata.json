@@ -1,0 +1,6 @@
+{
+  "name": "市场双棱镜 · 金融实相阅读器",
+  "description": "全六大金融板块双棱镜阅读矩阵：物理透镜无级调节理论模型与业内潜规则，深度案卷穿透解密纸面流程、黑箱底牌与监管审计铁证。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

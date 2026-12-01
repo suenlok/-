@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#FBF9F5</color>
+    <color name="colorPrimaryDark">#FBF9F5</color>
+    <color name="colorAccent">#9A3412</color>
+    <color name="editorialPaper">#FBF9F5</color>
+    <color name="editorialInk">#1C1917</color>
+</resources>
